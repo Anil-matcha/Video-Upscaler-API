@@ -1,0 +1,1 @@
+video-upscaler-api,ai-video-upscaler,video-super-resolution,upscale-video,python,javascript,curl,muapi,rest-api,video-processing,topaz,4k-video,ai-video-api,video-enhancement,developer-tools,api-client,generative-ai,machine-learning,media-tools,video-resolution
