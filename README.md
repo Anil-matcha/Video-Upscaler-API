@@ -6,6 +6,7 @@ Upscale video through standard, Pro, and Topaz model options. The model schemas 
 
 ## Related Projects
 
+- [Video Upscaler API on Hugging Face](https://huggingface.co/Muapi/Video-Upscaler-API)
 - [Video-to-Audio-API](https://github.com/Anil-matcha/Video-to-Audio-API)
 - [AI-Video-API](https://github.com/Anil-matcha/AI-Video-API)
 
